@@ -1,0 +1,72 @@
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Confidential datasets
+data/
+dataset/
+datasets/
+recordings/
+class recordings/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.vtt
+*.srt
+*.pdf
+*.csv
+
+# Generated outputs and trained models
+outputs/
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.log
+
+# Temporary and backup files
+*.bak
+*.tmp
+temp/
+tmp/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Additional security exclusions
+.env.*
+!.env.example
+models/
+*.pkl
+*.joblib
+*.bak
+*.tmp
+*.pem
+*.key
+*.gguf
+.pytest_cache/
+.vscode/
+temp/
+tmp/

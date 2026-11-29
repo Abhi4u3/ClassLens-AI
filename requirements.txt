@@ -1,0 +1,12 @@
+streamlit
+faster-whisper
+opencv-python
+librosa
+numpy
+pandas
+plotly
+webvtt-py
+ollama
+scikit-learn
+python-dotenv
+reportlab
